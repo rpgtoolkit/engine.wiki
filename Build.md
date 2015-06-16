@@ -6,8 +6,6 @@ This project uses [Maven](https://maven.apache.org/)
 
 # Example
 
-You will require **Maven 3** and **Git** on your PATH.
-
     git clone https://github.com/rpgtoolkit/core.git rpgtoolkit-core
     git clone https://github.com/rpgtoolkit/engine.git rpgtoolkit-engine
     cd rpgtoolkit-core
