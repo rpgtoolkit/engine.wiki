@@ -10,6 +10,7 @@ This project uses [Maven](https://maven.apache.org/)
     git clone https://github.com/rpgtoolkit/engine.git rpgtoolkit-engine
     cd rpgtoolkit-core
     mvn build
+    mvn install
     cd ..
     cd rpgtoolkit-engine
     mvn build
